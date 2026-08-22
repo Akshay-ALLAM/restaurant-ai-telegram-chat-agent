@@ -1,0 +1,12 @@
+Order ID,Customer Telegram ID,Customer Name,Items Ordered,Quantity,Total Amount (INR),Delivery Address,Order Type,Order Status,Timestamp,Special Instructions
+ORD-1001,812345001,Lucas Martin,"French Onion Soup, Steak Frites, Homemade Lemonade","2,1,2",47.0,Pickup at restaurant counter,Takeaway,Completed,6/1/2026 12:30,Extra mustard please
+ORD-1002,812345002,Camille Bernard,"Ratatouille, Garlic Bread, Espresso","1,2,1",31.0,Dine-in Table 4,Dine-in,Completed,6/1/2026 13:15,No onions
+ORD-1003,812345003,Emma Dubois,"Boeuf Bourguignon, Creme Brulee","2,2",54.0,Pickup at restaurant counter,Takeaway,Completed,6/2/2026 19:00,
+ORD-1004,812345004,Noah Thomas,"Margherita Pizza, Homemade Lemonade","1,2",22.0,Pickup at restaurant counter,Takeaway,Completed,6/3/2026 20:10,Less cheese
+ORD-1005,812345005,Sofia Rossi,"Tomato Bruschetta, Coq au Vin, Mineral Water","2,1,2",41.5,Dine-in Table 2,Dine-in,Completed,6/4/2026 13:45,
+ORD-1006,812345001,Lucas Martin,"Pepperoni Pizza, Homemade Lemonade","1,1",20.0,Pickup at restaurant counter,Takeaway,Completed,6/4/2026 21:00,
+ORD-1007,812345006,Hugo Lefevre,"Croque Monsieur, Four Cheese Pizza, Creme Brulee","1,1,2",42.0,Pickup at restaurant counter,Takeaway,Completed,6/5/2026 12:00,No garlic
+ORD-1008,812345007,Lea Moreau,"Grilled Salmon, Garlic Bread, Tarte Tatin","2,1,1",54.5,Dine-in Table 7,Dine-in,Preparing,6/6/2026 13:00,Peanut allergy
+ORD-1009,812345008,Adam Benali,"Boeuf Bourguignon, Espresso","1,1",22.5,Pickup at restaurant counter,Takeaway,Ready for Pickup,6/6/2026 13:20,
+ORD-1010,812345009,Chloe Petit,"French Onion Soup, Ratatouille, Mineral Water","1,1,2",30.5,Dine-in Table 1,Dine-in,Received,6/6/2026 13:35,Vegetarian order
+ORD-20260821-001,1210937216,Goku,"1 x Four Cheese Pizza, 1 x Creme Brulee",2,23.5,Pickup,Pickup,Confirmed,2026-08-21T18:35:35.380+02:00,

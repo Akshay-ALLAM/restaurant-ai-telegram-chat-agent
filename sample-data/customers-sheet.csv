@@ -1,0 +1,11 @@
+Telegram ID,Customer Name,Phone Number,Email,First Visit,Total Orders,Total Spent (INR),Preferred Order Type,Allergies / Notes
+812345001,Lucas Martin,+33 6 12 34 50 01,lucas.martin@example.com,2026-06-01,2,67.0,Takeaway,Prefers extra mustard
+812345002,Camille Bernard,+33 6 12 34 50 02,camille.bernard@example.com,2026-06-01,1,31.0,Dine-in,No onions
+812345003,Emma Dubois,+33 6 12 34 50 03,emma.dubois@example.com,2026-06-02,1,54.0,Takeaway,
+812345004,Noah Thomas,+33 6 12 34 50 04,noah.thomas@example.com,2026-06-03,1,22.0,Takeaway,Prefers less cheese
+812345005,Sofia Rossi,+33 6 12 34 50 05,sofia.rossi@example.com,2026-06-04,1,41.5,Dine-in,
+812345006,Hugo Lefevre,+33 6 12 34 50 06,hugo.lefevre@example.com,2026-06-05,1,42.0,Takeaway,No garlic
+812345007,Lea Moreau,+33 6 12 34 50 07,lea.moreau@example.com,2026-06-06,1,54.5,Dine-in,Allergic to peanuts
+812345008,Adam Benali,+33 6 12 34 50 08,adam.benali@example.com,2026-06-06,1,22.5,Takeaway,
+812345009,Chloe Petit,+33 6 12 34 50 09,chloe.petit@example.com,2026-06-06,1,30.5,Dine-in,Vegetarian
+812345010,Daniel Kim,+33 6 12 34 50 10,daniel.kim@example.com,2026-06-06,0,0.0,Unknown,New customer - not yet ordered

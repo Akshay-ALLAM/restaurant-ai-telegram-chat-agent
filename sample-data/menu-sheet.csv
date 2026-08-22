@@ -1,0 +1,21 @@
+Item ID,Item Name,Category,Price (INR),Description,Availability,Prep Time (mins)
+ITEM001,French Onion Soup,Starter,8.5,Classic onion soup topped with toasted bread and melted cheese,Available,15
+ITEM002,Escargots de Bourgogne,Starter,12.0,Burgundy snails baked with garlic and parsley butter,Available,15
+ITEM003,Croque Monsieur,Starter,11.0,Toasted ham and cheese sandwich with bechamel sauce,Available,12
+ITEM004,Tomato Bruschetta,Starter,8.0,"Toasted bread with tomatoes, basil, garlic, and olive oil",Available,8
+ITEM005,Garlic Bread,Starter,6.5,Toasted baguette with garlic and herb butter,Available,7
+ITEM006,Boeuf Bourguignon,Main Course,19.5,"Slow-cooked beef with red wine, carrots, mushrooms, and herbs",Available,25
+ITEM007,Coq au Vin,Main Course,18.5,Chicken braised in red wine with mushrooms and onions,Available,25
+ITEM008,Ratatouille,Main Course,15.0,Provençal vegetables slowly cooked with tomatoes and herbs,Available,20
+ITEM009,Steak Frites,Main Course,21.0,Grilled beef steak served with French fries and pepper sauce,Available,20
+ITEM010,Grilled Salmon,Main Course,20.0,Salmon fillet served with seasonal vegetables and lemon butter,Available,18
+ITEM011,Margherita Pizza,Pizza,13.0,"Tomato sauce, mozzarella, and fresh basil",Available,18
+ITEM012,Pepperoni Pizza,Pizza,15.5,"Tomato sauce, mozzarella, and pepperoni",Available,20
+ITEM013,Four Cheese Pizza,Pizza,16.0,"Mozzarella, goat cheese, blue cheese, and Emmental",Available,20
+ITEM014,Creme Brulee,Dessert,7.5,Vanilla custard with a crisp caramelized sugar topping,Available,6
+ITEM015,Tarte Tatin,Dessert,8.0,Warm caramelized apple tart served with cream,Available,8
+ITEM016,Espresso,Beverages,3.0,Freshly brewed French-style espresso,Available,3
+ITEM017,Homemade Lemonade,Beverages,4.5,Fresh lemon juice with sparkling water and mint,Available,4
+ITEM018,Mineral Water,Beverages,3.5,Still or sparkling French mineral water,Available,2
+ITEM019,Moules-Frites,Main Course,18.0,Mussels cooked in white wine served with French fries,Unavailable,25
+ITEM020,New York Cheesecake,Dessert,8.5,Creamy cheesecake with a red berry coulis,Unavailable,8
