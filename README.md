@@ -8,6 +8,8 @@ This portfolio project shows how a restaurant can answer menu questions, check c
 
 ## Demo
 
+Narrated walkthrough (AI voice): [English](demo/walkthrough-en.mp4) | [Français, voix IA](demo/walkthrough-fr.mp4)
+
 ![Telegram restaurant AI agent demo](demo/telegram-agent-demo.gif)
 
 The demo shows the Telegram assistant workflow being executed and connected across Telegram, Gemini, Google Sheets tools, Gmail notification, and Telegram response.
